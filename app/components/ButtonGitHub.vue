@@ -3,7 +3,7 @@
 <template>
 <div>
     <NuxtLink
-    to="https://github.com/AaronMasterProg"
+    to="https://github.com/DanielRosas05"
     target="_blank"
     class="Btn"
     >
