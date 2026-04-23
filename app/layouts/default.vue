@@ -41,7 +41,7 @@ import Background from "~/components/Background.vue";
 .glass-card {
   width: 100%;
   max-width: 520px;
-  background: rgba(8, 8, 20, 0.65);
+  background: rgba(7, 7, 51, 0.65);
   backdrop-filter: blur(28px);
   -webkit-backdrop-filter: blur(28px);
   border: 1px solid rgba(0, 255, 238, 0.18);
